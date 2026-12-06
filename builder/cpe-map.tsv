@@ -737,3 +737,6 @@ php-mbstring	php	php		built from the php source tarball
 php-gettext	php	php		built from the php source tarball
 php-sockets	php	php		built from the php source tarball
 libunwind	libunwind_project	libunwind
+esbuild	-	-		no NVD product
+simdutf	-	-		no NVD product
+python3-lazy-importer	-	-		no NVD product
